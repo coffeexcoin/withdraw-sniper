@@ -12,7 +12,7 @@
     "@abstract-foundation/agw-client": "latest",
     "@abstract-foundation/agw-react": "latest",
     "@privy-io/cross-app-connect": "^0.1.5",
-    "next": "14.2.13",
+    "next": "14.2.35",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "wagmi": "2.12.25",
